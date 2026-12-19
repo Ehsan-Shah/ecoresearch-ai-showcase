@@ -1,8 +1,8 @@
 # EcoResearch AI
 
-[![EcoResearch AI launch film: click to play](assets/banner.jpg)](https://ehsan-shah.github.io/assets/client-motion/ecoresearch-ai-launch.mp4)
+[![EcoResearch AI](assets/banner.jpg)](https://ehsan-shah.github.io/)
 
-<sub>Click the image to play the 82-second launch film. The file is also in this repository: [assets/launch-film.mp4](assets/launch-film.mp4).</sub>
+▶ **[Watch the 82-second launch film on my portfolio](https://ehsan-shah.github.io/)** (Work Highlights → EcoResearch AI).
 
 **Your private, offline research assistant.**
 
