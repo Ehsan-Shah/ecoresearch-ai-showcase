@@ -44,26 +44,7 @@ Study material ends up spread across folders, downloads and group chats. When yo
 
 ## How it runs
 
-```mermaid
-flowchart LR
-    U[Desktop window] --> W[React web app]
-    W -->|/api on 127.0.0.1| A[FastAPI backend]
-    A --> S[(SQLite + full-text index)]
-    A --> F[Your PDFs on this computer]
-    A --> L[Local AI<br/>Ollama]
-```
-
-Everything above runs on the user's own computer. There is no call to an outside AI API.
-
-## Technology
-
-| Layer | Stack |
-|---|---|
-| App | React, TypeScript, Vite, Tailwind CSS, in a desktop window |
-| Backend | Python, FastAPI |
-| Search | SQLite FTS5 full-text search, optional embeddings |
-| Local AI | Ollama with an open-weight model |
-| Delivery | One-file Windows installer |
+Everything runs on the user's own computer: the app, the library and the AI. There is no call to an outside AI service, and it works without internet. It is delivered as a one-file Windows installer.
 
 ## Engineering checks
 
@@ -73,7 +54,7 @@ Everything above runs on the user's own computer. There is no call to an outside
 
 ## Launch film
 
-The 82-second launch film was made in code with Remotion (React), with voice-over, music and sound design. It shows the app's real features: the library, page-cited answers, the no-guessing answer, Chat mode, the calculator and My Collections.
+The 82-second launch film has voice-over, music and sound design. It shows the app's real features: the library, page-cited answers, the no-guessing answer, Chat mode, the calculator and My Collections.
 
 ## Status
 
